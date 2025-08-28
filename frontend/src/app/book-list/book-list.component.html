@@ -1,0 +1,16 @@
+<h2>Book Manager</h2>
+
+<input [(ngModel)]="newBook.title" placeholder="Title" />
+<input [(ngModel)]="newBook.author" placeholder="Author" />
+<input [(ngModel)]="newBook.year" type="number" placeholder="Year" />
+<button (click)="addBook()">Add Book</button>
+
+<ul>
+  <li *ngFor="let book of books">
+    <input [(ngModel)]="book.title" />
+    <input [(ngModel)]="book.author" />
+    <input [(ngModel)]="book.year" type="number" />
+    <button (click)="updateBook(book)">Update</button>
+    <button (click)="deleteBook(book._id)">Delete</button>
+  </li>
+</ul>
